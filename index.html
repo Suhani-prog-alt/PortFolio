@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Suhani Sikarwar | Software Engineer Portfolio</title>
+    <link rel="stylesheet" href="index.css">
+    <!-- Google Fonts: Space Grotesk & Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Space+Grotesk:wght@400;600;700&display=swap"
+        rel="stylesheet">
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- Blueprint Grid Background -->
+    <div class="blueprint-bg"></div>
+
+    <!-- Navigation -->
+    <nav class="navbar glass-effect">
+        <div class="nav-content">
+            <a href="#home" class="logo">It's <span>Suhani</span></a>
+            <ul class="nav-links">
+                <li><a href="#about">About</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#achievements">Achievements</a></li>
+            </ul>
+            <div class="theme-toggle" id="theme-btn">
+                <i class="fas fa-moon"></i>
+            </div>
+            <div class="hamburger">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </nav>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="home" class="hero section-padding">
+            <div class="hero-content">
+                <p class="greeting">System.out.println("Hello, World!");</p>
+                <h1 class="glitch-text" data-text="Suhani Sikarwar">Suhani Sikarwar</h1>
+                <div class="typewriter-container">
+                    <span class="typewriter-text" id="typed-text"></span><span class="cursor">|</span>
+                </div>
+                <p class="hero-description">
+                    Motivated CSE student skilled in Python, HTML, and problem-solving. Experienced in building projects
+                    and practicing DSA. Focused on progress, passion, and purpose in every step I take!
+                </p>
+
+                <div class="hero-actions">
+                    <a href="Suhani_Sikarwar-resume.pdf" target="_blank" download="Suhani_Sikarwar-resume.pdf" class="btn primary-btn"><i class="fas fa-download" style="margin-right: 8px;"></i> Resume</a>
+                    <a href="#projects" class="btn secondary-btn glass-effect">View Projects</a>
+                    <a href="mailto:suhanisikarwar35@gmail.com" class="btn secondary-btn glass-effect">Contact Me</a>
+                </div>
+
+                <div class="social-links glass-effect">
+                    <a href="https://www.linkedin.com/in/suhani-sikarwar-402686326/" target="_blank"
+                        aria-label="LinkedIn" data-tooltip="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                    <a href="https://github.com/Suhani-prog-alt" target="_blank" aria-label="GitHub"
+                        data-tooltip="GitHub"><i class="fab fa-github"></i></a>
+                    <a href="https://leetcode.com/u/Suhani_Sikarwar/" target="_blank" aria-label="LeetCode"
+                        data-tooltip="LeetCode"><i class="fas fa-code"></i></a>
+                    <a href="https://codeforces.com/profile/Suhani_sikarwar__" target="_blank" aria-label="CodeForces"
+                        data-tooltip="CodeForces"><i class="fas fa-terminal"></i></a>
+                </div>
+            </div>
+            <div class="hero-image">
+                <img src="profile.jpeg" alt="Suhani Sikarwar" class="profile-photo">
+            </div>
+        </section>
+
+        <!-- About & Education Section -->
+        <section id="about" class="about section-padding hidden">
+            <h2 class="section-title">01. <span class="highlight">Knowledge Base</span></h2>
+            <div class="about-grid">
+                <div class="about-text glass-card">
+                    <h3>About Me</h3>
+                    <p>I am a quick learner with strong analytical thinking and an immense interest in software
+                        development. With a CPI of 9.27/10.0 at GLA University, I strive to excel both academically and
+                        practically through hackathons and coding challenges.</p>
+                </div>
+
+                <div class="education-timeline glass-card">
+                    <h3>Education</h3>
+
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content">
+                            <h4>B.Tech in Computer Science and Engineering</h4>
+                            <span class="university"><a href="https://www.gla.ac.in/" target="_blank" style="text-decoration: underline;">GLA University of Mathura</a></span>
+                            <span class="date">August 2024 – June 2028</span>
+                            <p class="gpa">CPI: 9.27/10.0</p>
+                            <p class="coursework">Coursework: DSA, Data Science, DBMS, Computer Architecture...</p>
+                        </div>
+                    </div>
+
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content">
+                            <h4>Senior Secondary School (12th)</h4>
+                            <span class="university"><a href="https://www.rbsmursan.com/" target="_blank" style="text-decoration: underline;">R.B.S Senior Secondary School Mursan</a></span>
+                            <span class="date">2023 - 2024</span>
+                            <p class="gpa">Score: 94.2%</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="projects section-padding hidden">
+            <h2 class="section-title">02. <span class="highlight">Engineered Solutions</span></h2>
+            <div class="projects-grid">
+
+                <!-- Project 1 -->
+                <div class="project-card glass-card">
+                    <div class="project-header">
+                        <div class="folder-icon"><i class="far fa-folder"></i></div>
+                        <div class="project-links">
+                            <a href="https://github.com/Suhani-prog-alt/Promptx_Studio" target="_blank"
+                                aria-label="GitHub Repository" data-tooltip="View Source"><i
+                                    class="fab fa-github"></i></a>
+                            <i class="fas fa-external-link-alt"></i>
+                        </div>
+                    </div>
+                    <div class="project-body">
+                        <h3>Prompt Based Video Editing Engine</h3>
+                        <p>Built a GenAI-powered video editing system enabling timeline-free editing through natural
+                            language prompts. Integrated speech recognition and automated video processing for
+                            short-form content generation.</p>
+                    </div>
+                    <div class="project-tech">
+                        <span>GenAI</span> <span>Python</span> <span>NLP</span>
+                    </div>
+                </div>
+
+                <!-- Project 2 -->
+                <div class="project-card glass-card">
+                    <div class="project-header">
+                        <div class="folder-icon"><i class="far fa-folder"></i></div>
+                        <div class="project-links">
+                            <i class="fab fa-github"></i>
+                        </div>
+                    </div>
+                    <div class="project-body">
+                        <h3>Agents Intensive Capstone</h3>
+                        <p>Engineered a multi-agent system featuring Self-Reflection and Chain-of-Thought reasoning,
+                            integrating external tool-use via APIs and the Model Context Protocol (MCP) to solve
+                            complex, multi-step tasks.</p>
+                    </div>
+                    <div class="project-tech">
+                        <span>LLMs</span> <span>APIs</span> <span>Python</span>
+                    </div>
+                </div>
+
+                <!-- Project 3 -->
+                <div class="project-card glass-card">
+                    <div class="project-header">
+                        <div class="folder-icon"><i class="far fa-folder"></i></div>
+                        <div class="project-links">
+                            <i class="fab fa-github"></i>
+                        </div>
+                    </div>
+                    <div class="project-body">
+                        <h3>Smart Helmet</h3>
+                        <p>IoT-enabled smart helmet utilizing sensors for real-time accident detection, impact
+                            measurement, and obstacle warnings to accelerate emergency response.</p>
+                    </div>
+                    <div class="project-tech">
+                        <span>IoT</span> <span>Arduino IDE</span> <span>C++</span>
+                    </div>
+                </div>
+
+                <!-- Project 4 -->
+                <div class="project-card glass-card">
+                    <div class="project-header">
+                        <div class="folder-icon"><i class="far fa-folder"></i></div>
+                        <div class="project-links">
+                            <i class="fab fa-github"></i>
+                        </div>
+                    </div>
+                    <div class="project-body">
+                        <h3>Web Projects</h3>
+                        <p>Completed various Front-End projects focusing on robust user interfaces and responsive web
+                            design principles that shaped my design-thinking methodology.</p>
+                    </div>
+                    <div class="project-tech">
+                        <span>HTML</span> <span>CSS</span> <span>JavaScript</span>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Skills & Tech Stack Section -->
+        <section id="skills" class="skills section-padding hidden">
+            <h2 class="section-title">03. <span class="highlight">Tech Stack</span></h2>
+            <div class="skills-container glass-card">
+
+                <div class="skill-category">
+                    <h3>Languages</h3>
+                    <div class="skill-tags">
+                        <span class="tag">C</span>
+                        <span class="tag">Java (DSA)</span>
+                        <span class="tag">Python</span>
+                        <span class="tag">JavaScript</span>
+                        <span class="tag">HTML5</span>
+                        <span class="tag">CSS3</span>
+                        <span class="tag">SQL</span>
+                    </div>
+                </div>
+
+                <div class="skill-category">
+                    <h3>Tools & Technologies</h3>
+                    <div class="skill-tags">
+                        <span class="tag">NodeJS</span>
+                        <span class="tag">MySQL</span>
+                        <span class="tag">Git & GitHub</span>
+                        <span class="tag">Bootstrap</span>
+                        <span class="tag">VS Code</span>
+                        <span class="tag">Arduino IDE</span>
+                        <span class="tag">Power BI</span>
+                        <span class="tag">Tableau</span>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Achievements Section -->
+        <section id="achievements" class="achievements section-padding hidden">
+            <h2 class="section-title">04. <span class="highlight">Milestones</span></h2>
+            <div class="achievements-grid">
+
+                <div class="achievement-card glass-card flex-row">
+                    <div class="icon-box"><i class="fas fa-trophy"></i></div>
+                    <div class="content">
+                        <h4>Hackathon Winner</h4>
+                        <p>Got 4th position in the AI-NIRMAN Hackathon.</p>
+                    </div>
+                </div>
+
+                <div class="achievement-card glass-card flex-row">
+                    <div class="icon-box"><i class="fas fa-brain"></i></div>
+                    <div class="content">
+                        <h4>Competitive Programming</h4>
+                        <p>Solved 300+ LeetCode problems & 862 Codeforces rating. Participated in 6+ Codathons.</p>
+                    </div>
+                </div>
+
+                <div class="achievement-card glass-card flex-row">
+                    <div class="icon-box"><i class="fas fa-certificate"></i></div>
+                    <div class="content">
+                        <h4>Google AI Agents Intensive</h4>
+                        <p>Engineered autonomous multi-agent systems using Gemini and Google’s ADK.</p>
+                    </div>
+                </div>
+
+                <div class="achievement-card glass-card flex-row">
+                    <div class="icon-box"><i class="fas fa-chart-pie"></i></div>
+                    <div class="content">
+                        <h4>Data Analytics (Deloitte & NoviTech)</h4>
+                        <p>Completed real-world data cleaning, visualization, and insight generation.</p>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <p>Data Scientist and Software Engineer | Suhani Sikarwar</p>
+            <p class="footer-subtitle">Built with HTML, CSS, JavaScript</p>
+            <div class="contact-info">
+                <span><i class="fas fa-map-marker-alt"></i> <a
+                        href="https://www.google.com/maps/search/?api=1&query=Hathras,+U.P.+India" target="_blank"
+                        aria-label="Open Map">Hathras, U.P. India</a></span>
+                <span><i class="fas fa-phone"></i> <a href="tel:+919259573556">+91 9259573556</a></span>
+                <span><i class="fas fa-envelope"></i> <a
+                        href="mailto:suhanisikarwar35@gmail.com">suhanisikarwar35@gmail.com</a></span>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

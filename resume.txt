@@ -1,0 +1,51 @@
+Suhani Sikarwar
+Mursan, Hathras-204213 U.P. India | suhanisikarwar35@gmail.com | +91 9259573556 | LeetCode | LinkedIn | Github
+CodeForces
+My Resume
+Motivated CSE student skilled in Python, HTML, and problem-solving. Experienced in building projects and practicing DSA.
+Quick learner with strong analytical thinking and interest in software development..
+Focused on progress, passion, and purpose in every step I take!
+Education
+GLA University of Mathura, B.Tech in Computer Science and Engineering Sept 2024 – May 2028
+• CPI: 9.27/10.0 (Till Now)
+• Coursework: Data Structure & Algorithms, Data Science & Visualization, Probability & Statistics, Computer Organization
+& Architecture, Digital Logic Lab, DBMS, Auto Cad
+R.B.S Senoir Secondary School Mursan, Hathras, Senior Scenodary School 2023 - 2024
+• Percentage: 94.2 %
+R.B.S Senoir Secondary School Mursan, Hathras, High School 2021 - 2022
+• Percentage: 94.6 %
+Projects
+Prompt Based Video Editing Engine Project
+• Built a GenAI-powered video editing system enabling timeline-free editing through natural language prompts.
+• Integrated speech recognition and automated video processing for short-form content generation.
+Agents Intensive Capstone Project Project
+• Engineered a multi-agent system featuring Self-Reflection and Chain-of-Thought reasoning, integrating external tool-use
+via APIs and the Model Context Protocol (MCP) to solve complex, multi-step tasks.
+• Optimized agent performance through LLM-as-a-Judge evaluation frameworks and implemented stateful memory
+management to ensure high-fidelity , production-ready autonomous workflows.
+Smart Helmet Project
+• IoT-enabled smart helmet utilizing sensors for real-time accident detection, impact measurement, and obstacle warnings
+to accelerate emergency response.
+• Tools Used: MPU6050, HC-SR04 Ultrasonic Sensor, Arduino IDE
+Web Project Project
+• I completed few Front-End projects which give me a new way of thinking.
+• Tools Used: HTML, CSS, Java Script
+Certificates
+AI Agents Intensive Course with Google Badge Certificate
+• Engineered autonomous multi-agent systems using Gemini and Google’s ADK during an intensive, specialized 5-day
+Google and Kaggle technical workshop.
+Deloitte Certificate
+• Earned a Deloitte Virtual Data Analytics certificate for completing real-world data cleaning, visualization, and insight
+generation tasks.
+Data Analytics Certificate
+• Completed a Data Analytics Training Program by NoviTech R&D Pvt. Ltd., gaining hands-on experience in data processing
+and visualization
+Technologies
+Languages: C, Java (DSA), HTML, CSS, JavaScript, NodeJS, SQL, Python
+Technologies: Visual Studio Code, Bootstrap, MySQL, Oracle, Canva, Power BI, Tableau, GitHub, Arduino IDE, AutoCad
+Extracurricular Activities
+Hackathon: Participated in AI-NIRMAN Hackathon and got 4th position in that.
+Codathon: Participated in 6+ Codathon events, gaining experience in competitive programming and problem-solving.
+WorkShop: Participated in a skill-building workshop focused on practical learning and industry-relevant concepts.
+Member of Club: Active member of the Saturangle Club, Easy Knowledge Club.
+Problem Solver: Solved 300+ coding problems (LeetCode), 862 Codeforces rating, strong in DSA.
