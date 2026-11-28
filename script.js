@@ -35,10 +35,10 @@ document.querySelectorAll('.nav-links a').forEach(link => {
 // Typewriter Effect
 const typedTextSpan = document.getElementById("typed-text");
 const textArray = [
-    "Software Developer.", 
-    "Problem Solver.", 
-    "Innovator.",
-    "CSE Student."
+    "Software Developer.",
+    "AI & Data Science Enthusiast.",
+    "Problem Solver.",
+    "Open-Source Contributor."
 ];
 const typingDelay = 100;
 const erasingDelay = 50;

@@ -567,6 +567,80 @@ ul {
     font-size: 0.95rem;
 }
 
+/* ====== Experience Section ====== */
+.experience {
+    max-width: 1400px;
+    margin: 0 auto;
+}
+
+.experience-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(360px, 1fr));
+    gap: 2rem;
+}
+
+.experience-card {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+}
+
+.experience-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 1rem;
+    margin-bottom: 1.25rem;
+    flex-wrap: wrap;
+}
+
+.experience-header h3 {
+    font-size: 1.35rem;
+    color: var(--text-primary);
+    margin-bottom: 0.25rem;
+}
+
+.experience-header .company {
+    display: block;
+    font-size: 0.95rem;
+    color: var(--accent-cyan);
+    font-family: var(--font-heading);
+    font-weight: 600;
+}
+
+.experience-header .exp-date {
+    font-size: 0.85rem;
+    font-family: var(--font-heading);
+    color: var(--text-secondary);
+    background: rgba(212, 163, 115, 0.12);
+    border: 1px solid rgba(212, 163, 115, 0.3);
+    padding: 4px 12px;
+    border-radius: 20px;
+    white-space: nowrap;
+}
+
+.experience-bullets {
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+    flex-grow: 1;
+}
+
+.experience-bullets li {
+    position: relative;
+    padding-left: 1.25rem;
+    font-size: 0.95rem;
+    color: var(--text-secondary);
+}
+
+.experience-bullets li::before {
+    content: '▹';
+    position: absolute;
+    left: 0;
+    color: var(--accent-cyan);
+    font-weight: 700;
+}
+
 /* ====== Projects Section ====== */
 .projects {
     max-width: 1400px;
@@ -575,7 +649,7 @@ ul {
 
 .projects-grid {
     display: grid;
-    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
     gap: 2rem;
 }
 
@@ -583,6 +657,10 @@ ul {
     display: flex;
     flex-direction: column;
     height: 100%;
+}
+
+.project-body {
+    flex-grow: 1;
 }
 
 .project-header {
@@ -684,10 +762,18 @@ ul {
 }
 
 .achievement-card.flex-row {
+    display: flex;
     flex-direction: row;
     align-items: center;
     gap: 1.5rem;
     padding: 1.5rem;
+}
+
+.achievement-card .ext-icon {
+    font-size: 0.78rem;
+    color: var(--accent-cyan);
+    margin-left: 6px;
+    opacity: 0.85;
 }
 
 .icon-box {
@@ -849,5 +935,12 @@ ul {
 
     .hero-actions {
         justify-content: center;
+        flex-wrap: wrap;
+    }
+
+    .experience-grid,
+    .projects-grid,
+    .achievements-grid {
+        grid-template-columns: 1fr;
     }
 }
